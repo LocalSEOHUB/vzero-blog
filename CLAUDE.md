@@ -5,9 +5,11 @@ comments — the same proven scaffold as the sibling GitHub Pages, GitLab Pages 
 Cloudflare Pages blogs, but with its own codebase, content and visual design going
 forward.
 
-**Deployed** at https://creativedigitalgrowth.vercel.app/ via v0.app -> Vercel, connected
-to `CreativeDigitalGrowth/vzero-blog` on GitHub (`main`, auto-deploys on push). One item
-still open — see "Still to configure" below.
+**Deployment target** https://localseohub.vercel.app/ via v0.app -> Vercel, connected to
+`LocalSEOHUB/vzero-blog` on GitHub (`main`, auto-deploys on push once a Vercel project is
+created). The domain above is a placeholder following this project family's naming
+convention — this project isn't actually deployed to Vercel today. See "Still to
+configure" below.
 
 ## Design language
 
@@ -38,7 +40,7 @@ npm install --no-save --force @astrojs/compiler-binding-wasm32-wasi
 ## Editing content
 
 The CMS at `/admin/` on the live site uses the GitHub backend — **"Sign In Using Access
-Token"** with a fine-grained PAT scoped to `CreativeDigitalGrowth/vzero-blog` (same
+Token"** with a fine-grained PAT scoped to `LocalSEOHUB/vzero-blog` (same
 pattern as the sibling Cloudflare blog; **not** "Sign In with GitHub", which hangs — see
 that project's `docs/troubleshooting.md`). Saving is a commit to `main`, which Vercel
 picks up automatically.
@@ -86,12 +88,14 @@ and `src/content.config.ts` are one contract.
 
 ## Still to configure
 
-- `src/consts.ts` — `GISCUS.repo` (empty until GitHub Discussions is enabled on
-  `CreativeDigitalGrowth/vzero-blog` — needs repo admin, not just push access),
+- An actual Vercel project connected to `LocalSEOHUB/vzero-blog` — nothing is deployed
+  yet, so `https://localseohub.vercel.app/` is only a placeholder domain.
+- `src/consts.ts` — `GISCUS.repoId`/`GISCUS.categoryId` (empty until GitHub Discussions
+  is enabled on `LocalSEOHUB/vzero-blog` — needs repo admin, not just push access),
   `SOCIAL_LINKS` (empty), `AUTHOR_NAME`/`AUTHOR_BIO`/`AUTHOR_EMAIL` (still template
   defaults)
-- A custom domain, if `creativedigitalgrowth.vercel.app` is not the permanent home —
-  update it together in `astro.config.mjs`, `public/admin/config.yml`
+- The real domain, once a Vercel project exists and its assigned/custom domain is known
+  — update it together in `astro.config.mjs`, `public/admin/config.yml`
   (`site_url`/`display_url`) and `public/robots.txt` in one pass, same as any Vercel
   custom-domain switch.
 

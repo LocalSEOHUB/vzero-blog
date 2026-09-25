@@ -2,11 +2,15 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-// Deployed via v0.app -> Vercel, connected to CreativeDigitalGrowth/vzero-blog on
+// Deployed via v0.app -> Vercel, connected to LocalSEOHUB/vzero-blog on
 // GitHub. src/lib/url.ts mediates every internal link, so the site can move under a
 // sub-path (or a different domain) later by changing `site`/`base` here alone.
+//
+// `site` below is a placeholder following this project family's naming convention
+// (brand-word.host-tld) — this project isn't actually deployed to Vercel today.
+// Correct it once/if a real Vercel project exists for LocalSEOHUB/vzero-blog.
 export default defineConfig({
-  site: 'https://creativedigitalgrowth.vercel.app',
+  site: 'https://localseohub.vercel.app',
   trailingSlash: 'always',
   integrations: [
     sitemap({

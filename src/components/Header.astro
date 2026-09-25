@@ -27,7 +27,9 @@ const isCurrent = (href: string) => {
   <div class="sidebar-inner">
     <div class="sidebar-top">
       <a class="brand" href={withBase('/')}>
-        <span class="mark" aria-hidden="true">{SITE_TITLE.charAt(0)}</span>
+        <span class="mark" aria-hidden="true">
+          <img src={withBase('/logo.png')} alt="LocalSEOHUB" width="32" height="32" loading="eager" />
+        </span>
         {SITE_TITLE}
       </a>
       <ThemeToggle />

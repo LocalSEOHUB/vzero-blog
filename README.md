@@ -10,10 +10,13 @@ design and its own content:
 - **vzero-blog (this project)** — bold, high-contrast, thick borders and hard offset
   shadows; a print-zine/neo-brutalist register
 
-**Live at https://creativedigitalgrowth.vercel.app/** — deployed via v0.app -> Vercel,
-connected to [CreativeDigitalGrowth/vzero-blog](https://github.com/CreativeDigitalGrowth/vzero-blog)
-on GitHub (`main`, auto-deploys on push). See [CLAUDE.md](CLAUDE.md) for what's still
-left to configure (Giscus, socials, author details).
+Connected to [LocalSEOHUB/vzero-blog](https://github.com/LocalSEOHUB/vzero-blog) on
+GitHub (`main`, auto-deploys on push) for deployment via v0.app -> Vercel. **Not yet
+actually deployed** — `https://localseohub.vercel.app/` is a placeholder domain
+following this project family's naming convention; correct it in `astro.config.mjs`,
+`public/admin/config.yml` and `public/robots.txt` once/if a real Vercel project exists.
+See [CLAUDE.md](CLAUDE.md) for what's still left to configure (Giscus, socials, author
+details).
 
 ## Quick start
 

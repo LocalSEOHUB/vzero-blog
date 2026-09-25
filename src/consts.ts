@@ -1,7 +1,7 @@
 /**
  * Single place to edit the blog's identity. Nothing else hardcodes these values.
  */
-export const SITE_TITLE = 'Creative Digital Growth';
+export const SITE_TITLE = 'LocalSEOHUB';
 export const SITE_DESCRIPTION =
   'A small, fast, hand-built blog about the things worth writing down.';
 
@@ -40,14 +40,16 @@ export const TOC_MIN_HEADINGS = 3;
  * Giscus (GitHub Discussions comments).
  * Fill these in from https://giscus.app after enabling Discussions and installing
  * the Giscus app on the repo. While `repo`, `repoId` or `categoryId` are empty the
- * comment section renders a short notice instead of the widget — deliberately left
- * unset here: this project has no public GitHub repo yet (see README.md).
+ * comment section renders a short notice instead of the widget. `repo` is set since
+ * the GitHub repo now exists (LocalSEOHUB/vzero-blog, public) — `repoId` and
+ * `categoryId` are per-installation IDs from giscus.app and can't be copied from a
+ * sibling project.
  */
 export const GISCUS = {
-  repo: '',
-  repoId: '',
+  repo: 'LocalSEOHUB/vzero-blog',
+  repoId: '', // TODO: fill in after enabling Giscus on the new repo
   category: 'Announcements',
-  categoryId: '',
+  categoryId: '', // TODO: fill in after enabling Giscus on the new repo
   mapping: 'pathname',
   reactionsEnabled: '1',
   inputPosition: 'top',
