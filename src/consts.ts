@@ -63,4 +63,15 @@ export const GISCUS = {
 export const CONTACT_FORM_ENDPOINT = '';
 
 /** Optional social links shown in the footer. Add entries as needed. */
-export const SOCIAL_LINKS: { label: string; href: string }[] = [];
+export const SOCIAL_LINKS = [
+  { label: 'GitHub', href: 'https://github.com/LocalSEOHUB' },
+] as const;
+
+/** Sibling LocalSEOHUB blogs — same content family, one per static host. */
+export const SIBLING_SITES = [
+  { label: 'GitHub Pages', href: 'https://localseohub.github.io/' },
+  { label: 'Cloudflare Pages', href: 'https://localseohub.pages.dev/' },
+  { label: 'Netlify', href: 'https://localseohub.netlify.app/' },
+  { label: 'Firebase', href: 'https://localseohub-3d04d.firebaseapp.com/' },
+  { label: 'Bolt.new', href: 'https://localseohub.bolt.host/' },
+] as const;
